@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This repo is no longer maintained. Checkout [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) for recent demos and example code. 
+
 # Gemini Multimodal Live API command-line client
 
 This is a full-featured client for the Gemini Multimodal Live API, written in Python with minimal dependencies.
